@@ -1,0 +1,1 @@
+To run MinIO service, we need to run command `minio server $MINIO_VOLUMES $MINIO_OPTS`
